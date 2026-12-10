@@ -19,3 +19,4 @@ class TokenStore(private val context: Context) {
     suspend fun save(token: String) { context.sessionDataStore.edit { it[key] = token } }
     suspend fun clear() { context.sessionDataStore.edit { it.remove(key) } }
 }
+
