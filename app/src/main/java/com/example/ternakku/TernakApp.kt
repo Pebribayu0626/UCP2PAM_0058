@@ -18,3 +18,4 @@ class TernakApp : Application() {
         katalogRepo = KatalogRepository(api)
     }
 }
+
