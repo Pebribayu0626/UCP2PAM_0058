@@ -33,3 +33,4 @@ data class KatalogRequest(
 // Kalau response berupa array/objek langsung, hapus wrapper di ApiService.
 data class ApiResponse<T>(val message: String? = null, val data: T? = null)
 
+
