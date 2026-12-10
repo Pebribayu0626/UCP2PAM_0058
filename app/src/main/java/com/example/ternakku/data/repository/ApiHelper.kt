@@ -28,3 +28,4 @@ suspend fun <T> safeCall(block: suspend () -> Response<T>): Result<T> = try {
     Result.failure(e)
 }
 
+
