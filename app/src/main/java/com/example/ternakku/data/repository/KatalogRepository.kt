@@ -23,3 +23,4 @@ class KatalogRepository(private val api: ApiService) {
     suspend fun delete(id: Int): Result<Unit> =
         safeCall { api.delete(id) }.map { }
 }
+
