@@ -24,3 +24,4 @@ class KatalogRepository(private val api: ApiService) {
         safeCall { api.delete(id) }.map { }
 }
 
+
