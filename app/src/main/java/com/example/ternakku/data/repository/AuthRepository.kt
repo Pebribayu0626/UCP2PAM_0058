@@ -25,3 +25,4 @@ class AuthRepository(private val api: ApiService, private val store: TokenStore)
 
     suspend fun hasToken() = !store.token().isNullOrBlank()
 }
+
